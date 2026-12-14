@@ -1,0 +1,87 @@
+table listings_clean
+	lineageTag: a142a210-f6e1-4f13-8b6d-dc95da68002d
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: ecb6a300-fb48-4c1b-aaa9-a2c9df72c7e1
+		summarizeBy: sum
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column neighbourhood_cleansed
+		dataType: string
+		lineageTag: add64830-ed6a-4212-8e36-0f83ccc50970
+		summarizeBy: none
+		sourceColumn: neighbourhood_cleansed
+
+		annotation SummarizationSetBy = Automatic
+
+	column room_type
+		dataType: string
+		lineageTag: 78fc3815-4182-4f15-9abe-f77720f83294
+		summarizeBy: none
+		sourceColumn: room_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column accommodates
+		dataType: int64
+		formatString: 0
+		lineageTag: c7ce713f-e786-46ae-a548-e64841ccb047
+		summarizeBy: sum
+		sourceColumn: accommodates
+
+		annotation SummarizationSetBy = Automatic
+
+	column n_bathrooms
+		dataType: double
+		lineageTag: 999e90d5-d19f-41b5-949c-931040242d9c
+		summarizeBy: sum
+		sourceColumn: n_bathrooms
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column price_eur
+		dataType: double
+		lineageTag: 2e6af68b-8957-41d6-b321-e52411bccae5
+		summarizeBy: sum
+		sourceColumn: price_eur
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column number_of_reviews_ltm
+		dataType: int64
+		formatString: 0
+		lineageTag: 22c82858-d716-4bd5-aaa0-f6783b8c85d5
+		summarizeBy: sum
+		sourceColumn: number_of_reviews_ltm
+
+		annotation SummarizationSetBy = Automatic
+
+	column availability_365
+		dataType: int64
+		formatString: 0
+		lineageTag: c7c1f3b4-0f12-452b-9524-5491dd0fa05b
+		summarizeBy: sum
+		sourceColumn: availability_365
+
+		annotation SummarizationSetBy = Automatic
+
+	partition listings_clean = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents("C:\Users\jouer\projects\data-portfolio\data\clean\listings_clean.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

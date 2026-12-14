@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "hotel_like_market"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e9be126e-2188-4b97-8df2-3a7a7b127d26"
+  }
+}

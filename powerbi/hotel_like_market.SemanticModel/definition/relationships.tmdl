@@ -1,0 +1,4 @@
+relationship AutoDetected_ec61e3db-99de-455e-a02e-ef631431deca
+	fromColumn: listings_clean.neighbourhood_cleansed
+	toColumn: dim_neighbourhood.neighbourhood_cleansed
+

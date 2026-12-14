@@ -21,3 +21,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 # Clean data: not committed (recreated by running the scripts)
 data/clean/*
 !data/clean/.gitkeep
+
+# Power BI project: local cache (contains data) and per-machine settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

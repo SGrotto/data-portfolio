@@ -1,0 +1,31 @@
+table dim_neighbourhood
+	isHidden
+	lineageTag: 47dc9d27-9761-4dd8-8dca-52cb804aae4e
+
+	column neighbourhood_cleansed
+		dataType: string
+		isHidden
+		lineageTag: 88561e87-987f-4c08-b91e-75550796c676
+		summarizeBy: none
+		sourceColumn: neighbourhood_cleansed
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_neighbourhood = m
+		mode: import
+		source =
+				let
+				    Source = listings_clean,
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"id", "room_type", "accommodates", "n_bathrooms", "price_eur", "number_of_reviews_ltm", "availability_365"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns")
+				in
+				    #"Removed Duplicates"
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
