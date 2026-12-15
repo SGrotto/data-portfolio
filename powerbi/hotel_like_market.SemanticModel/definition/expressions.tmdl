@@ -1,0 +1,7 @@
+expression ProjectRoot = "C:\Users\jouer\projects\data-portfolio" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: b524fcc0-d10d-4ceb-ad7b-b6a33bdbe04f
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

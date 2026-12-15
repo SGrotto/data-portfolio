@@ -1,10 +1,8 @@
 table dim_neighbourhood
-	isHidden
 	lineageTag: 47dc9d27-9761-4dd8-8dca-52cb804aae4e
 
 	column neighbourhood_cleansed
 		dataType: string
-		isHidden
 		lineageTag: 88561e87-987f-4c08-b91e-75550796c676
 		summarizeBy: none
 		sourceColumn: neighbourhood_cleansed

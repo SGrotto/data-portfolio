@@ -1,0 +1,25 @@
+table room_type
+	lineageTag: 2bf46dc8-e38a-4b79-8a5f-800a434d5109
+
+	column room_type
+		dataType: string
+		lineageTag: 19eeb50c-2899-47b9-bb96-45f6e217079b
+		summarizeBy: none
+		sourceColumn: room_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition room_type = m
+		mode: import
+		source =
+				let
+				    Source = listings_clean,
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"id", "neighbourhood_cleansed", "accommodates", "n_bathrooms", "price_eur", "number_of_reviews_ltm", "availability_365"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns")
+				in
+				    #"Removed Duplicates"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

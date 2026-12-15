@@ -33,6 +33,19 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 621,
+            "y": 84
+          },
+          "nodeIndex": "room_type",
+          "nodeLineageTag": "2bf46dc8-e38a-4b79-8a5f-800a434d5109",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "Toutes les tables",

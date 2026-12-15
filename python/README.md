@@ -23,3 +23,6 @@ more than the 90 nights a year allowed for a main residence, and where are they?
 
 **Reproduce:** download `listings.csv.gz` from Inside Airbnb into `data/raw/`, install
 `requirements.txt`, then run the notebook top to bottom.
+
+### Power BI
+Open `powerbi/hotel_like_market.pbip`, then set the `ProjectRoot` parameter (Transform data → Manage Parameters) to your local clone path and refresh.

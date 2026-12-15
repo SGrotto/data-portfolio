@@ -2,3 +2,7 @@ relationship AutoDetected_ec61e3db-99de-455e-a02e-ef631431deca
 	fromColumn: listings_clean.neighbourhood_cleansed
 	toColumn: dim_neighbourhood.neighbourhood_cleansed
 
+relationship AutoDetected_94c2ef63-9934-48ce-af99-5e22407cbc0b
+	fromColumn: listings_clean.room_type
+	toColumn: room_type.room_type
+

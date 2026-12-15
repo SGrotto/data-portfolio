@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4ae07e5fbe476a763c6a",
+  "position": {
+    "x": 89.325767825050988,
+    "y": 34.737798598630938,
+    "z": 0,
+    "height": 774.15665448377524,
+    "width": 595.50511883367324,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_neighbourhood"
+                    }
+                  },
+                  "Property": "neighbourhood_cleansed"
+                }
+              },
+              "queryRef": "dim_neighbourhood.neighbourhood_cleansed",
+              "nativeQueryRef": "neighbourhood_cleansed"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "listings_clean"
+                        }
+                      },
+                      "Property": "neighbourhood_cleansed"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "listings_clean.neighbourhood_cleansed",
+              "nativeQueryRef": "Nombre de neighbourhood_cleansed"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "09d0a9189606504e3a78",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_neighbourhood"
+              }
+            },
+            "Property": "neighbourhood_cleansed"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "17ca3c14906ad81cfa09",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "listings_clean"
+                  }
+                },
+                "Property": "neighbourhood_cleansed"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

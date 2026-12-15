@@ -5,10 +5,10 @@ table listings_clean
 		dataType: int64
 		formatString: 0
 		lineageTag: ecb6a300-fb48-4c1b-aaa9-a2c9df72c7e1
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: id
 
-		annotation SummarizationSetBy = Automatic
+		annotation SummarizationSetBy = User
 
 	column neighbourhood_cleansed
 		dataType: string
@@ -77,7 +77,7 @@ table listings_clean
 		mode: import
 		source =
 				let
-				    Source = Parquet.Document(File.Contents("C:\Users\jouer\projects\data-portfolio\data\clean\listings_clean.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				    Source = Parquet.Document(File.Contents(ProjectRoot & "\data\clean\listings_clean.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
 				in
 				    Source
 
