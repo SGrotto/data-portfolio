@@ -11,7 +11,7 @@
         {
           "location": {
             "x": 13,
-            "y": 0
+            "y": 14
           },
           "nodeIndex": "listings_clean",
           "nodeLineageTag": "a142a210-f6e1-4f13-8b6d-dc95da68002d",
@@ -24,7 +24,7 @@
         {
           "location": {
             "x": 350,
-            "y": 84
+            "y": 98
           },
           "nodeIndex": "dim_neighbourhood",
           "nodeLineageTag": "47dc9d27-9761-4dd8-8dca-52cb804aae4e",
@@ -37,12 +37,24 @@
         {
           "location": {
             "x": 621,
-            "y": 84
+            "y": 98
           },
           "nodeIndex": "room_type",
           "nodeLineageTag": "2bf46dc8-e38a-4b79-8a5f-800a434d5109",
           "size": {
             "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 892,
+            "y": 0
+          },
+          "nodeIndex": "ref_arrondissements",
+          "size": {
+            "height": 300,
             "width": 234
           },
           "zIndex": 0

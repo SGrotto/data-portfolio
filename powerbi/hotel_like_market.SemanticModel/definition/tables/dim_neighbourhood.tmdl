@@ -6,10 +6,41 @@ table dim_neighbourhood
 		lineageTag: 88561e87-987f-4c08-b91e-75550796c676
 		summarizeBy: none
 		sourceColumn: neighbourhood_cleansed
+		sortByColumn: 'ref_arrondissements.c_ar'
 
 		changedProperty = IsHidden
 
+		changedProperty = SortByColumn
+
 		annotation SummarizationSetBy = Automatic
+
+	column 'ref_arrondissements.c_ar'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f0cdca2-4171-4801-9841-497bd305455c
+		summarizeBy: none
+		sourceColumn: ref_arrondissements.c_ar
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ref_arrondissements.c_arinsee'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7b046288-ad40-4f56-9094-b31571bbdade
+		summarizeBy: none
+		sourceColumn: ref_arrondissements.c_arinsee
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ref_arrondissements.surface'
+		dataType: double
+		lineageTag: 3e5b2d7d-814c-4dac-a33e-fcea6b4e6758
+		summarizeBy: sum
+		sourceColumn: ref_arrondissements.surface
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	partition dim_neighbourhood = m
 		mode: import
@@ -17,9 +48,11 @@ table dim_neighbourhood
 				let
 				    Source = listings_clean,
 				    #"Removed Columns" = Table.RemoveColumns(Source,{"id", "room_type", "accommodates", "n_bathrooms", "price_eur", "number_of_reviews_ltm", "availability_365"}),
-				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns")
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns"),
+				    #"Merged Queries" = Table.NestedJoin(#"Removed Duplicates", {"neighbourhood_cleansed"}, ref_arrondissements, {"l_aroff"}, "ref_arrondissements", JoinKind.LeftOuter),
+				    #"Expanded {0}" = Table.ExpandTableColumn(#"Merged Queries", "ref_arrondissements", {"c_ar", "c_arinsee", "surface"}, {"ref_arrondissements.c_ar", "ref_arrondissements.c_arinsee", "ref_arrondissements.surface"})
 				in
-				    #"Removed Duplicates"
+				    #"Expanded {0}"
 
 	changedProperty = IsHidden
 

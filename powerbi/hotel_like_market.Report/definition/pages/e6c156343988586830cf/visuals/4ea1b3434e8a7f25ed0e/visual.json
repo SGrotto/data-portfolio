@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "4ea1b3434e8a7f25ed0e",
+  "position": {
+    "x": 963.11351351351357,
+    "y": 33.210810810810813,
+    "z": 1,
+    "height": 1010.8540540540541,
+    "width": 726.48648648648657
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ref_arrondissements"
+                        }
+                      },
+                      "Property": "surface_m2"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ref_arrondissements.surface_m2)",
+              "nativeQueryRef": "Somme de surface_m2"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

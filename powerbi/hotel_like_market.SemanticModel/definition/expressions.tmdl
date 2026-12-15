@@ -5,3 +5,14 @@ expression ProjectRoot = "C:\Users\jouer\projects\data-portfolio" meta [IsParame
 
 	annotation PBI_ResultType = Text
 
+expression test_unmatched =
+		let
+		    Source = Table.NestedJoin(dim_neighbourhood, {"neighbourhood_cleansed"}, ref_arrondissements, {"l_aroff"}, "ref_arrondissements", JoinKind.LeftAnti)
+		in
+		    Source
+	lineageTag: cf69c1ad-20a9-428e-a43c-74e87b1d0ebb
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
