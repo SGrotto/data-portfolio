@@ -39,3 +39,6 @@ DuckDB (SQL), pandas (Python), Power BI, Git and GitHub.
 
 ### Caveats
 - Snapshot of 16 September 2026. Reviews only cover listings still online at that date, so past activity is undercounted (survivorship bias).
+
+### Power BI
+Open `powerbi/hotel_like_market.pbip`, then set the `ProjectRoot` parameter (Transform data → Manage Parameters) to your local clone path and refresh.
