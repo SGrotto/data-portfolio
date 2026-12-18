@@ -10,6 +10,8 @@ COPY (
         neighbourhood_cleansed,
         room_type,
         accommodates,
+        host_id,
+        calculated_host_listings_count,
         CASE
             WHEN LOWER(bathrooms_text) LIKE '%half%' THEN 0.5
             WHEN bathrooms_text = 'No bathroom' THEN 0
