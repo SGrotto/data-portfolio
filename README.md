@@ -20,6 +20,7 @@ The author, Sébastien Grotto, is an economist who spent seven years cleaning, s
 - To reproduce: download the file from the URL above and place it in `data/raw/`
 - Note: prices in the raw data contain the $ symbol but are actually recorded in euros (source: row 49 of Inside Airbnb Data Dictionary: https://docs.google.com/spreadsheets/d/1iWCNJcSutYqpULSQHlNyGInUvHg2BoUGoNRIGa6Szc4/edit?gid=1322284596#gid=1322284596)
 - Arrondissement reference data: Ville de Paris, opendata.paris.fr (ODbL licence).
+- Dwellings: INSEE, Recensement de la population 2023, Base des principaux indicateurs (Licence Ouverte): https://www.insee.fr/fr/statistiques/8997194#consulter
 
 ## Tools
 
@@ -43,3 +44,10 @@ DuckDB (SQL), pandas (Python), Power BI, Git and GitHub.
 
 ### Power BI
 Open `powerbi/hotel_like_market.pbip`, then set the `ProjectRoot` parameter (Transform data → Manage Parameters) to your local clone path and refresh.
+Data model:
+- One row = one listing (identified in `id`).
+- Star schema, all relationships many-to-one, single direction: dimension → fact
+- `listings_clean` (fact): one row per listing (`id`), from `data/clean/listings_clean.parquet`
+- `dim_neighbourhood`: one row per arrondissement (20), key `neighbourhood_cleansed`; adds `arr_num` (sort order), `insee_code` and `surface_km2` from the Ville de Paris reference table (staging query `ref_arrondissements`, not loaded).
+- `dim_room_type`: one row per room type, key `room_type`.
+- `dim_host`: one row per host (54,481), key `host_id`, with the host's listing count; one value per host checked in pandas before loading.
