@@ -9,14 +9,14 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_QueryOrder = ["listings_clean","dim_neighbourhood","room_type","ProjectRoot","ref_arrondissements","test_unmatched"]
+annotation PBI_QueryOrder = ["listings_clean","dim_neighbourhood","dim_room_type","ProjectRoot","ref_arrondissements","test_unmatched","dim_host","ref_insee_logement"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
 ref table listings_clean
 ref table dim_neighbourhood
-ref table room_type
-ref table ref_arrondissements
+ref table dim_room_type
+ref table dim_host
 
 ref cultureInfo fr-FR
 

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "b43d7bdd5d350caa90c7",
+  "position": {
+    "x": 994.53252923112393,
+    "y": 46.543154982461346,
+    "z": 1,
+    "height": 891.7305111972031,
+    "width": 675.76452801663049
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dim_neighbourhood"
+                        }
+                      },
+                      "Property": "ref_insee_logement.dwellings_total"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "dim_neighbourhood.ref_insee_logement.dwellings_total",
+              "nativeQueryRef": "Somme de ref_insee_logement.dwellings_total"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "96fa24cdeeb0a0a062cc",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_neighbourhood"
+                  }
+                },
+                "Property": "ref_insee_logement.dwellings_total"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

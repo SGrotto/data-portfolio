@@ -5,13 +5,13 @@
       "ordinal": 0,
       "scrollPosition": {
         "x": 0,
-        "y": 0
+        "y": 66.4000015258789
       },
       "nodes": [
         {
           "location": {
-            "x": 13,
-            "y": 14
+            "x": 485,
+            "y": 17
           },
           "nodeIndex": "listings_clean",
           "nodeLineageTag": "a142a210-f6e1-4f13-8b6d-dc95da68002d",
@@ -23,38 +23,39 @@
         },
         {
           "location": {
-            "x": 350,
-            "y": 98
+            "x": 28,
+            "y": 0
           },
           "nodeIndex": "dim_neighbourhood",
           "nodeLineageTag": "47dc9d27-9761-4dd8-8dca-52cb804aae4e",
           "size": {
-            "height": 104,
+            "height": 183,
             "width": 234
           },
           "zIndex": 0
         },
         {
           "location": {
-            "x": 621,
-            "y": 98
+            "x": 811.66665649414063,
+            "y": 1
           },
-          "nodeIndex": "room_type",
+          "nodeIndex": "dim_host",
+          "nodeLineageTag": "def66533-61c3-4057-92f8-efdc5d594c92",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 812,
+            "y": 206
+          },
+          "nodeIndex": "dim_room_type",
           "nodeLineageTag": "2bf46dc8-e38a-4b79-8a5f-800a434d5109",
           "size": {
             "height": 104,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 892,
-            "y": 0
-          },
-          "nodeIndex": "ref_arrondissements",
-          "size": {
-            "height": 300,
             "width": 234
           },
           "zIndex": 0

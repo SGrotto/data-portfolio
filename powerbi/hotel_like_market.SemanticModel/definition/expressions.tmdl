@@ -16,3 +16,35 @@ expression test_unmatched =
 
 	annotation PBI_ResultType = Table
 
+expression ref_arrondissements =
+		let
+		    Source = Csv.Document(File.Contents(ProjectRoot & "\data\ref\arrondissements.csv"),[Delimiter=";", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+		    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Identifiant séquentiel de l’arrondissement", Int64.Type}, {"Numéro d’arrondissement", Int64.Type}, {"Numéro d’arrondissement INSEE", Int64.Type}, {"Nom de l’arrondissement", type text}, {"Nom officiel de l’arrondissement", type text}, {"N_SQ_CO", Int64.Type}, {"Surface", type number}, {"Périmètre", type number}, {"Geometry X Y", type text}, {"Geometry", type text}}),
+		    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Identifiant séquentiel de l’arrondissement", "N_SQ_CO", "Périmètre", "Geometry X Y", "Geometry"}),
+		    #"Renamed Columns" = Table.RenameColumns(#"Removed Columns",{{"Nom officiel de l’arrondissement", "l_aroff"}, {"Nom de l’arrondissement", "l_ar"}, {"Numéro d’arrondissement", "c_ar"}, {"Numéro d’arrondissement INSEE", "c_arinsee"}, {"Surface", "surface"}}),
+		    #"Duplicated Column" = Table.DuplicateColumn(#"Renamed Columns", "surface", "surface - Copier"),
+		    #"Renamed Columns1" = Table.RenameColumns(#"Duplicated Column",{{"surface - Copier", "surface_m2"}}),
+		    #"Divided Column" = Table.TransformColumns(#"Renamed Columns1", {{"surface_m2", each _ / 1000000, type number}}),
+		    #"Renamed Columns2" = Table.RenameColumns(#"Divided Column",{{"surface_m2", "surface_km2"}})
+		in
+		    #"Renamed Columns2"
+	lineageTag: 25afb6cd-a3ba-4671-b253-7c4358ec953d
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression ref_insee_logement =
+		let
+		    Source = Csv.Document(File.Contents(ProjectRoot & "\data\ref\insee_logement_2023_paris.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+		    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"insee_code", Int64.Type}, {"dwellings_total", type number}, {"main_res", type number}, {"second_occasional", type number}, {"vacant", type number}})
+		in
+		    #"Changed Type"
+	lineageTag: 0f9055fe-8f4d-4a75-8381-51edc34c75fc
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

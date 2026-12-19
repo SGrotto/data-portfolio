@@ -42,6 +42,46 @@ table dim_neighbourhood
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	column 'ref_insee_logement.dwellings_total'
+		dataType: double
+		lineageTag: 6dd739c1-4efb-40cb-8405-7ee3f6636fa2
+		summarizeBy: none
+		sourceColumn: ref_insee_logement.dwellings_total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ref_insee_logement.main_res'
+		dataType: double
+		lineageTag: 7556a9f5-3a1f-48de-9f4f-a233392b8b01
+		summarizeBy: none
+		sourceColumn: ref_insee_logement.main_res
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ref_insee_logement.second_occasional'
+		dataType: double
+		lineageTag: 10dbbf26-7e0b-4e0d-ba48-3b83aa33f230
+		summarizeBy: none
+		sourceColumn: ref_insee_logement.second_occasional
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ref_insee_logement.vacant'
+		dataType: double
+		lineageTag: a39b259d-6b02-4770-a771-49848aab2790
+		summarizeBy: none
+		sourceColumn: ref_insee_logement.vacant
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	partition dim_neighbourhood = m
 		mode: import
 		source =
@@ -50,9 +90,13 @@ table dim_neighbourhood
 				    #"Removed Columns" = Table.RemoveColumns(Source,{"id", "room_type", "accommodates", "n_bathrooms", "price_eur", "number_of_reviews_ltm", "availability_365"}),
 				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns"),
 				    #"Merged Queries" = Table.NestedJoin(#"Removed Duplicates", {"neighbourhood_cleansed"}, ref_arrondissements, {"l_aroff"}, "ref_arrondissements", JoinKind.LeftOuter),
-				    #"Expanded {0}" = Table.ExpandTableColumn(#"Merged Queries", "ref_arrondissements", {"c_ar", "c_arinsee", "surface"}, {"ref_arrondissements.c_ar", "ref_arrondissements.c_arinsee", "ref_arrondissements.surface"})
+				    #"Expanded {0}" = Table.ExpandTableColumn(#"Merged Queries", "ref_arrondissements", {"c_ar", "c_arinsee", "surface"}, {"ref_arrondissements.c_ar", "ref_arrondissements.c_arinsee", "ref_arrondissements.surface"}),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Expanded {0}",{"host_id", "calculated_host_listings_count"}),
+				    #"Removed Duplicates1" = Table.Distinct(#"Removed Columns1", {"ref_arrondissements.c_ar"}),
+				    #"Merged Queries1" = Table.NestedJoin(#"Removed Duplicates1", {"ref_arrondissements.c_arinsee"}, ref_insee_logement, {"insee_code"}, "ref_insee_logement", JoinKind.LeftOuter),
+				    #"Expanded {0}1" = Table.ExpandTableColumn(#"Merged Queries1", "ref_insee_logement", {"dwellings_total", "main_res", "second_occasional", "vacant"}, {"ref_insee_logement.dwellings_total", "ref_insee_logement.main_res", "ref_insee_logement.second_occasional", "ref_insee_logement.vacant"})
 				in
-				    #"Expanded {0}"
+				    #"Expanded {0}1"
 
 	changedProperty = IsHidden
 

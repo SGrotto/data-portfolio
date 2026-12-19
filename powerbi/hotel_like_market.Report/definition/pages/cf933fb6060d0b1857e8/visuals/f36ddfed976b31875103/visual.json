@@ -1,0 +1,154 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "f36ddfed976b31875103",
+  "position": {
+    "x": 682.53713063428268,
+    "y": 76.308499077124779,
+    "z": 1,
+    "height": 364.5850511462628,
+    "width": 612.58767314691829
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_room_type"
+                    }
+                  },
+                  "Property": "room_type"
+                }
+              },
+              "queryRef": "dim_room_type.room_type",
+              "nativeQueryRef": "room_type"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Listings"
+                }
+              },
+              "queryRef": "listings_clean.Listings",
+              "nativeQueryRef": "Listings"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Entire homes"
+                }
+              },
+              "queryRef": "listings_clean.Entire homes",
+              "nativeQueryRef": "Entire homes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Share entire homes"
+                }
+              },
+              "queryRef": "listings_clean.Share entire homes",
+              "nativeQueryRef": "Share entire homes"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "8a6bbd9fe0eecd127302",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_room_type"
+              }
+            },
+            "Property": "room_type"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4a075a8b021300a83790",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "listings_clean"
+              }
+            },
+            "Property": "Listings"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "fa174750c75042bd550e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "listings_clean"
+              }
+            },
+            "Property": "Entire homes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0aa484d9e7aead39032d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "listings_clean"
+              }
+            },
+            "Property": "Share entire homes"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

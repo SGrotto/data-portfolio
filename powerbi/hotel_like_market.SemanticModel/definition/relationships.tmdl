@@ -4,11 +4,9 @@ relationship AutoDetected_ec61e3db-99de-455e-a02e-ef631431deca
 
 relationship AutoDetected_94c2ef63-9934-48ce-af99-5e22407cbc0b
 	fromColumn: listings_clean.room_type
-	toColumn: room_type.room_type
+	toColumn: dim_room_type.room_type
 
-relationship AutoDetected_386b2ce0-5e55-4690-b03a-e147a2e45fdc
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: ref_arrondissements.c_ar
-	toColumn: dim_neighbourhood.'ref_arrondissements.c_ar'
+relationship AutoDetected_86456c40-f6c2-4867-90a0-72726f85d0ae
+	fromColumn: listings_clean.host_id
+	toColumn: dim_host.host_id
 

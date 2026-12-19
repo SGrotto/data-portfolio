@@ -1,4 +1,4 @@
-table room_type
+table dim_room_type
 	lineageTag: 2bf46dc8-e38a-4b79-8a5f-800a434d5109
 
 	column room_type
@@ -9,15 +9,19 @@ table room_type
 
 		annotation SummarizationSetBy = Automatic
 
-	partition room_type = m
+	partition dim_room_type = m
 		mode: import
 		source =
 				let
 				    Source = listings_clean,
 				    #"Removed Columns" = Table.RemoveColumns(Source,{"id", "neighbourhood_cleansed", "accommodates", "n_bathrooms", "price_eur", "number_of_reviews_ltm", "availability_365"}),
-				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns")
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Columns"),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Removed Duplicates",{"host_id", "calculated_host_listings_count"}),
+				    #"Removed Duplicates1" = Table.Distinct(#"Removed Columns1")
 				in
-				    #"Removed Duplicates"
+				    #"Removed Duplicates1"
+
+	changedProperty = Name
 
 	annotation PBI_NavigationStepName = Navigation
 

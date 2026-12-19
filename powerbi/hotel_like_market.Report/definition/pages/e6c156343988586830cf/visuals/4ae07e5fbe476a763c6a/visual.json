@@ -53,42 +53,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "09d0a9189606504e3a78",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_neighbourhood"
-              }
-            },
-            "Property": "neighbourhood_cleansed"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "17ca3c14906ad81cfa09",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "listings_clean"
-                  }
-                },
-                "Property": "neighbourhood_cleansed"
-              }
-            },
-            "Function": 5
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
