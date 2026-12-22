@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "2ad4b8a43ac19822918b",
+  "position": {
+    "x": 1612.1500872503975,
+    "y": 96.50703893502974,
+    "z": 5000,
+    "height": 844.43659068151021,
+    "width": 212.31548565706544
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Share multi-host"
+                }
+              },
+              "queryRef": "listings_clean.Share multi-host",
+              "nativeQueryRef": "Share multi-host"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -14,6 +14,29 @@ table listings_clean
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	measure Hotel-like = CALCULATE([Listings], listings_clean[number_of_reviews_ltm] >= 12, dim_room_type[room_type] = "Entire home/apt")
+		formatString: 0
+		lineageTag: 8bfef4c0-868c-4abc-b14e-2ad6973ddbd3
+
+	measure 'Share hotel-like' = DIVIDE([Hotel-like], [Entire homes])
+		lineageTag: 2bdf95af-f333-40a5-be4f-310e72bd8336
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Hotel-like per 1,000 dwellings' = DIVIDE([Hotel-like], SUM(dim_neighbourhood[ref_insee_logement.dwellings_total])) * 1000
+		lineageTag: 6a81bc25-4e1e-4cef-ae2b-363c361f66ec
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Hotel-like multi-host' = CALCULATE([Hotel-like], dim_host[calculated_host_listings_count] > 1)
+		formatString: 0
+		lineageTag: b2db831c-799c-4fbb-9ab0-7ac7e46c3fa3
+
+	measure 'Share multi-host' = DIVIDE([Hotel-like multi-host], [Hotel-like])
+		lineageTag: 6decb79e-bd8b-43a1-95e5-8e27e283d62d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column id
 		dataType: int64
 		formatString: 0
@@ -25,17 +48,23 @@ table listings_clean
 
 	column neighbourhood_cleansed
 		dataType: string
+		isHidden
 		lineageTag: add64830-ed6a-4212-8e36-0f83ccc50970
 		summarizeBy: none
 		sourceColumn: neighbourhood_cleansed
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
 	column room_type
 		dataType: string
+		isHidden
 		lineageTag: 78fc3815-4182-4f15-9abe-f77720f83294
 		summarizeBy: none
 		sourceColumn: room_type
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 
@@ -88,10 +117,13 @@ table listings_clean
 
 	column host_id
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: fd51d759-9409-4b5f-a663-48f6aec9d4aa
 		summarizeBy: none
 		sourceColumn: host_id
+
+		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic
 

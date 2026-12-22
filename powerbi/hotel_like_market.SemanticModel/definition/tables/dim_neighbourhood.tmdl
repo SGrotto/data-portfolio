@@ -1,6 +1,11 @@
 table dim_neighbourhood
 	lineageTag: 47dc9d27-9761-4dd8-8dca-52cb804aae4e
 
+	measure hotel_like_share = DIVIDE([Hotel-like], [Entire homes])
+		lineageTag: aa7340a2-303e-492b-904e-8051bfb114b4
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column neighbourhood_cleansed
 		dataType: string
 		lineageTag: 88561e87-987f-4c08-b91e-75550796c676

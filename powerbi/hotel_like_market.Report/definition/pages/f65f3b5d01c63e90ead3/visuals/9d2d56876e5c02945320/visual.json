@@ -1,0 +1,159 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "9d2d56876e5c02945320",
+  "position": {
+    "x": 309.20410065237655,
+    "y": 51.53401677539609,
+    "z": 2002,
+    "height": 940.49580615097864,
+    "width": 780.37225402742649
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_neighbourhood"
+                    }
+                  },
+                  "Property": "neighbourhood_cleansed"
+                }
+              },
+              "queryRef": "dim_neighbourhood.neighbourhood_cleansed",
+              "nativeQueryRef": "neighbourhood_cleansed"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Hotel-like per 1,000 dwellings"
+                }
+              },
+              "queryRef": "listings_clean.Hotel-like per 1,000 dwellings",
+              "nativeQueryRef": "Hotel-like per 1,000 dwellings",
+              "format": "0.0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Hotel-like"
+                }
+              },
+              "queryRef": "listings_clean.Hotel-like",
+              "nativeQueryRef": "Hotel-like",
+              "format": "#,0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Share hotel-like"
+                }
+              },
+              "queryRef": "listings_clean.Share hotel-like",
+              "nativeQueryRef": "Share hotel-like",
+              "format": "0.0 %;-0.0 %;0.0 %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_neighbourhood"
+                  }
+                },
+                "Property": "neighbourhood_cleansed"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "15f70978b83795180006",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_neighbourhood"
+              }
+            },
+            "Property": "neighbourhood_cleansed"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d916038c1a9cdaa52c8d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "listings_clean"
+              }
+            },
+            "Property": "Hotel-like per 1,000 dwellings"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e09315871666d48c240c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "listings_clean"
+              }
+            },
+            "Property": "Hotel-like"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2a08555450d5111e7628",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "listings_clean"
+              }
+            },
+            "Property": "Share hotel-like"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

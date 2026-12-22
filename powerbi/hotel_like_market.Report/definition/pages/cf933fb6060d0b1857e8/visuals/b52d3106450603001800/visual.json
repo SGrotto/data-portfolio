@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "b52d3106450603001800",
+  "position": {
+    "x": 1770,
+    "y": 96.50703893502974,
+    "z": 6000,
+    "height": 844.43659068151021,
+    "width": 150
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Hotel-like multi-host"
+                }
+              },
+              "queryRef": "listings_clean.Hotel-like multi-host",
+              "nativeQueryRef": "Hotel-like multi-host"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

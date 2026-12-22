@@ -1,2 +1,3841 @@
 cultureInfo fr-FR
 
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "listing_clean": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "listing clean": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "listings_clean": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "citation clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "entry clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "item clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "list clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "catalogue clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "catalog clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "inventory clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "register clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "record clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "roll clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "listing_clean.neighbourhood_cleansed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "neighbourhood_cleansed"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "neighbourhood cleansed": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "neighbourhood_cleansed": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.room_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "room_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "room type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "room_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "room category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "room genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "room manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "room variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "room brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "room class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.accommodates": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "accommodates"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "accommodates": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.n_bathroom": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "n_bathrooms"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "n bathroom": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "n_bathrooms": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "bathroom": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "n lavatory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "n toilet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "n restroom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "lavatory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "toilet": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "restroom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.price_eur": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "price_eur"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "price eur": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "price_eur": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.number_of_reviews_ltm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "number_of_reviews_ltm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "number of reviews ltm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "number of review ltm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "number_of_reviews_ltm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "quantity of review ltm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.786
+			          }
+			        },
+			        {
+			          "amount of review ltm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "count of review ltm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "no of review ltm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.availability_365": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "availability_365"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "availability 365": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "availability_365": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.host_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "host_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "host id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "host_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "host": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "host identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "host identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "host identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "host credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "congregation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "multitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "horde": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "army": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "crowd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "swarm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.calculated_host_listings_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "calculated_host_listings_count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calculated host listings count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "calculated host listing count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "calculated_host_listings_count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "listings count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "listing count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "host listings count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "host listing count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "calculated host listing amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "host listing amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "listing amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.listings": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Listings"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "listings": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "schedule": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "program": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "guide": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "citation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "entries": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.entire_homes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Entire homes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "entire homes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "homes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "entire family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "entire household": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "entire background": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "household": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "background": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "entire institution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "entire hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "entire eldercare": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "entire residence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.share_entire_homes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Share entire homes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "share entire homes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "share entire family": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "share entire household": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "share entire background": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "share entire institution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "share entire hospice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "share entire eldercare": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "share entire residence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "share entire establishment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "share entire habitat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.458
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.hotellike": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Hotel-like"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hotel-like": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hotel like": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "like": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "guesthouse like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "inn like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hostel like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "roadhouse like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "motel like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tavern like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "pub like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "lodge like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "resort like": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.share_hotellike_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Share hotel-like"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "share hotel-like 2": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "share hotel like 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "like 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "hotel like 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "hotel": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "share hotel": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "share guesthouse like 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "share inn like 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "guesthouse like 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "inn like 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "share guesthouse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "share inn": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "share hostel like 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "hostel like 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "guesthouse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inn": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.hotellike_per_1000_dwellings": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Hotel-like per 1,000 dwellings"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hotel-like per 1,000 dwellings": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hotel like per 1,000 dwellings": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "guesthouse like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "inn like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "hostel like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "roadhouse like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "motel like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "tavern like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "pub like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "lodge like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.479
+			          }
+			        },
+			        {
+			          "resort like per 1,000 dwelling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.479
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.hotellike_multihost": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Hotel-like multi-host"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hotel-like multi-host": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hotel like multi host": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "guesthouse like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "inn like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "hostel like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "roadhouse like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "motel like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "tavern like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "pub like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "lodge like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "resort like multi host": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "listing_clean.share_multihost": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "listings_clean",
+			          "ConceptualProperty": "Share multi-host"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "share multi-host": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "share multi host": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "share multi-congregation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "share multi-multitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "share multi-horde": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "share multi-army": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "share multi congregation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "share multi multitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "share multi horde": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "share multi army": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "share multi-crowd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "share multi-swarm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim neighbourhood": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_neighbourhood": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "neighbourhood": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.neighbourhood_cleansed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "neighbourhood_cleansed"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "neighbourhood cleansed": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "neighbourhood_cleansed": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_arrondissements_c_ar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_arrondissements.c_ar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_arrondissements.c_ar": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ref_arrondissement.c_ar": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_arrondissements_c_arinsee": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_arrondissements.c_arinsee"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_arrondissements.c_arinsee": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ref_arrondissement.c_arinsee": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_arrondissements_surface": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_arrondissements.surface"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_arrondissements.surface": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ref_arrondissement.surface": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "ref_arrondissement. facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "ref_arrondissement. façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "ref_arrondissement. exterior": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "ref_arrondissement. shell": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "ref_arrondissement. side": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "ref_arrondissement. top": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "ref_arrondissement. outside": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "ref_arrondissement. plane": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "ref_arrondissement. face": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_insee_logement_dwellings_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_insee_logement.dwellings_total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_insee_logement.dwellings_total": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_insee_logement_main_re": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_insee_logement.main_res"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_insee_logement.main_re": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_insee_logement_second_occasional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_insee_logement.second_occasional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_insee_logement.second_occasional": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.ref_insee_logement_vacant": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "ref_insee_logement.vacant"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ref_insee_logement.vacant": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood.hotel_like_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_neighbourhood",
+			          "ConceptualProperty": "hotel_like_share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hotel like share": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hotel_like_share": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "share": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "like share": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "hotel": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "guesthouse like share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "inn like share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "hostel like share": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "guesthouse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inn": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "like part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "like portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "like segment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "like cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "like stake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dim_room_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_room_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim room type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_room_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim room category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dim room genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dim room manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dim room variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dim room brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim room class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim room kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim room style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim room form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim room grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "dim_room_type.room_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_room_type",
+			          "ConceptualProperty": "room_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "room type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "room_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "room category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "room genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "room manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "room variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "room brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "room class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_host": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_host"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim host": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_host": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "host": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim congregation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim multitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim horde": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim army": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "congregation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "multitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "horde": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "army": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dim crowd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dim swarm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dim_host.host_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_host",
+			          "ConceptualProperty": "host_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "host id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "host_id": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "host": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "host identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "host identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "host identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "host credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "congregation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "multitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "horde": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "army": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "crowd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "swarm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "dim_host.calculated_host_listings_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_host",
+			          "ConceptualProperty": "calculated_host_listings_count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calculated host listings count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "calculated host listing count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "calculated_host_listings_count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "listings count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "listing count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "host listings count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "host listing count": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "calculated host listing amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "host listing amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "listing amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "listing_clean_has_dim_neighbourhood": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_dim_neighbourhoods"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "listing_clean"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_listing_clean"
+			        }
+			      ]
+			    },
+			    "dim_host_has_calculated_host_listings_count": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_host"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_host": {
+			          "Target": {
+			            "Entity": "dim_host"
+			          }
+			        },
+			        "dim_host.calculated_host_listings_count": {
+			          "Target": {
+			            "Entity": "dim_host.calculated_host_listings_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_host"
+			            },
+			            "Object": {
+			              "Role": "dim_host.calculated_host_listings_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_hosts_have_calculated_host_listings_counts"
+			        }
+			      ]
+			    },
+			    "dim_host_has_host_id": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_host"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_host": {
+			          "Target": {
+			            "Entity": "dim_host"
+			          }
+			        },
+			        "dim_host.host_id": {
+			          "Target": {
+			            "Entity": "dim_host.host_id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_host"
+			            },
+			            "Object": {
+			              "Role": "dim_host.host_id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_hosts_have_host_ids"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "dim_host"
+			            },
+			            "Name": {
+			              "Role": "dim_host.host_id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "host_ids_are_names_IDs_of_dim_hosts"
+			        }
+			      ]
+			    },
+			    "dim_room_type_has_room_type": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_room_type"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_room_type": {
+			          "Target": {
+			            "Entity": "dim_room_type"
+			          }
+			        },
+			        "dim_room_type.room_type": {
+			          "Target": {
+			            "Entity": "dim_room_type.room_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_room_type"
+			            },
+			            "Object": {
+			              "Role": "dim_room_type.room_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_room_types_have_room_types"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_dim_neighbourhood_hotel_like_share": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "dim_neighbourhood.hotel_like_share": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.hotel_like_share"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.hotel_like_share"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_hotel_like_share"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_insee_logement_vacant": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_insee_logement_vacant": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_insee_logement_vacant"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_insee_logement_vacant"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_insee_logement_vacant"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_insee_logement_second_occasional": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_insee_logement_second_occasional": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_insee_logement_second_occasional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_insee_logement_second_occasional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_insee_logement_second_occasionals"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_insee_logement_main_re": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_insee_logement_main_re": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_insee_logement_main_re"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_insee_logement_main_re"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_insee_logement_main_res"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_insee_logement_dwellings_total": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_insee_logement_dwellings_total": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_insee_logement_dwellings_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_insee_logement_dwellings_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_insee_logement_dwellings_totals"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_arrondissements_surface": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_arrondissements_surface": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_arrondissements_surface"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_arrondissements_surface"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_arrondissements_surfaces"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_arrondissements_c_arinsee": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_arrondissements_c_arinsee": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_arrondissements_c_arinsee"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_arrondissements_c_arinsee"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_arrondissements_c_arinsees"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_ref_arrondissements_c_ar": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.ref_arrondissements_c_ar": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.ref_arrondissements_c_ar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.ref_arrondissements_c_ar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_ref_arrondissements_c_ars"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_neighbourhood_cleansed": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "dim_neighbourhood.neighbourhood_cleansed": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood.neighbourhood_cleansed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "dim_neighbourhood.neighbourhood_cleansed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_neighbourhood_cleansed"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_share_multihost": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.share_multihost": {
+			          "Target": {
+			            "Entity": "listing_clean.share_multihost"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.share_multihost"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_share_multihost"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_hotellike_multihost": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.hotellike_multihost": {
+			          "Target": {
+			            "Entity": "listing_clean.hotellike_multihost"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.hotellike_multihost"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_hotellike_multihost"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_hotellike_per_1000_dwellings": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.hotellike_per_1000_dwellings": {
+			          "Target": {
+			            "Entity": "listing_clean.hotellike_per_1000_dwellings"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.hotellike_per_1000_dwellings"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_hotellike_per_1000_dwellings"
+			        }
+			      ]
+			    },
+			    "dim_neighbourhood_has_listing_clean_hotellike_per_1000_dwellings": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_neighbourhood"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_neighbourhood": {
+			          "Target": {
+			            "Entity": "dim_neighbourhood"
+			          }
+			        },
+			        "listing_clean.hotellike_per_1000_dwellings": {
+			          "Target": {
+			            "Entity": "listing_clean.hotellike_per_1000_dwellings"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_neighbourhood"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.hotellike_per_1000_dwellings"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_neighbourhoods_have_hotellike_per_1000_dwellings"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_share_hotellike_2": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.share_hotellike_2": {
+			          "Target": {
+			            "Entity": "listing_clean.share_hotellike_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.share_hotellike_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_share_hotellike_2"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_share_hotellike_1": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.share_hotellike_1": {
+			          "Target": {
+			            "Entity": "listing_clean.share_hotellike_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.share_hotellike_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_share_hotellike_1"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_hotellike": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.hotellike": {
+			          "Target": {
+			            "Entity": "listing_clean.hotellike"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.hotellike"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_hotellike"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_share_entire_homes": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.share_entire_homes": {
+			          "Target": {
+			            "Entity": "listing_clean.share_entire_homes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.share_entire_homes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_share_entire_homes"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_entire_homes": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.entire_homes": {
+			          "Target": {
+			            "Entity": "listing_clean.entire_homes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.entire_homes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_entire_homes"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_listings": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.listings": {
+			          "Target": {
+			            "Entity": "listing_clean.listings"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.listings"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_listings"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_calculated_host_listings_count": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.calculated_host_listings_count": {
+			          "Target": {
+			            "Entity": "listing_clean.calculated_host_listings_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.calculated_host_listings_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_calculated_host_listings_counts"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_availability_365": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.availability_365": {
+			          "Target": {
+			            "Entity": "listing_clean.availability_365"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.availability_365"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_availability_365"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_number_of_reviews_ltm": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.number_of_reviews_ltm": {
+			          "Target": {
+			            "Entity": "listing_clean.number_of_reviews_ltm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.number_of_reviews_ltm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_number_of_reviews_ltm"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_price_eur": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.price_eur": {
+			          "Target": {
+			            "Entity": "listing_clean.price_eur"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.price_eur"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_price_eurs"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_n_bathroom": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.n_bathroom": {
+			          "Target": {
+			            "Entity": "listing_clean.n_bathroom"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.n_bathroom"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_n_bathrooms"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_accommodates": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.accommodates": {
+			          "Target": {
+			            "Entity": "listing_clean.accommodates"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.accommodates"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_accommodates"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_id": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "listing_clean.id": {
+			          "Target": {
+			            "Entity": "listing_clean.id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "listing_clean.id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_ids"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Name": {
+			              "Role": "listing_clean.id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ids_are_names_IDs_of_listing_clean"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_dim_room_type": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "dim_room_type": {
+			          "Target": {
+			            "Entity": "dim_room_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "dim_room_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_dim_room_types"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_room_type"
+			            },
+			            "Object": {
+			              "Role": "listing_clean"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_room_types_have_listing_clean"
+			        }
+			      ]
+			    },
+			    "listing_clean_has_dim_host": {
+			      "Binding": {
+			        "ConceptualEntity": "listings_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "listing_clean": {
+			          "Target": {
+			            "Entity": "listing_clean"
+			          }
+			        },
+			        "dim_host": {
+			          "Target": {
+			            "Entity": "dim_host"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "listing_clean"
+			            },
+			            "Object": {
+			              "Role": "dim_host"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "listing_clean_have_dim_hosts"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_host"
+			            },
+			            "Object": {
+			              "Role": "listing_clean"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_hosts_have_listing_clean"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

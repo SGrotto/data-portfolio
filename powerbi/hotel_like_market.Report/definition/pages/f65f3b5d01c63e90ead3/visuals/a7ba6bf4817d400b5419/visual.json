@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "a7ba6bf4817d400b5419",
+  "position": {
+    "x": 29.448009585940621,
+    "y": 259.51058447610171,
+    "z": 2001,
+    "height": 84.663027559579291,
+    "width": 248.467580881374
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Share multi-host"
+                }
+              },
+              "queryRef": "listings_clean.Share multi-host",
+              "nativeQueryRef": "Share multi-host",
+              "format": "0.0 %;-0.0 %;0.0 %"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'(e) Share multi-host'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

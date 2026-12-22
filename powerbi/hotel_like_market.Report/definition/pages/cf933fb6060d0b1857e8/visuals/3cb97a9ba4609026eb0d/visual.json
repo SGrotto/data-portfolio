@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "3cb97a9ba4609026eb0d",
+  "position": {
+    "x": 1346.2731931436649,
+    "y": 96.50703893502974,
+    "z": 4000,
+    "height": 844.43659068151021,
+    "width": 212.31548565706544
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Hotel-like per 1,000 dwellings"
+                }
+              },
+              "queryRef": "listings_clean.Hotel-like per 1,000 dwellings",
+              "nativeQueryRef": "Hotel-like per 1,000 dwellings"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

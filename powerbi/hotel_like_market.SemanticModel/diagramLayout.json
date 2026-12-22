@@ -10,8 +10,8 @@
       "nodes": [
         {
           "location": {
-            "x": 485,
-            "y": 17
+            "x": 418,
+            "y": 0
           },
           "nodeIndex": "listings_clean",
           "nodeLineageTag": "a142a210-f6e1-4f13-8b6d-dc95da68002d",
@@ -23,8 +23,8 @@
         },
         {
           "location": {
-            "x": 28,
-            "y": 0
+            "x": 7,
+            "y": 13
           },
           "nodeIndex": "dim_neighbourhood",
           "nodeLineageTag": "47dc9d27-9761-4dd8-8dca-52cb804aae4e",
@@ -36,8 +36,8 @@
         },
         {
           "location": {
-            "x": 811.66665649414063,
-            "y": 1
+            "x": 848.66665649414063,
+            "y": 0
           },
           "nodeIndex": "dim_host",
           "nodeLineageTag": "def66533-61c3-4057-92f8-efdc5d594c92",
@@ -49,8 +49,8 @@
         },
         {
           "location": {
-            "x": 812,
-            "y": 206
+            "x": 847,
+            "y": 282
           },
           "nodeIndex": "dim_room_type",
           "nodeLineageTag": "2bf46dc8-e38a-4b79-8a5f-800a434d5109",

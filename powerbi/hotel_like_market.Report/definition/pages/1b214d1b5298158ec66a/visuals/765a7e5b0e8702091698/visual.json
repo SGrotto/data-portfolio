@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "765a7e5b0e8702091698",
+  "position": {
+    "x": 285.27759286379978,
+    "y": 301.84209825589136,
+    "z": 1,
+    "height": 300,
+    "width": 300
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_room_type"
+                    }
+                  },
+                  "Property": "room_type"
+                }
+              },
+              "queryRef": "dim_room_type.room_type",
+              "nativeQueryRef": "room_type"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "listings_clean"
+                    }
+                  },
+                  "Property": "Share hotel-like"
+                }
+              },
+              "queryRef": "listings_clean.Share hotel-like",
+              "nativeQueryRef": "Share hotel-like"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "89b57263a417693cca81",
+  "position": {
+    "x": 1011.7196150938771,
+    "y": 65.272233231863041,
+    "z": 0,
+    "height": 861.0913845588085,
+    "width": 298.74599056121929
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_neighbourhood"
+                    }
+                  },
+                  "Property": "hotel_like_share"
+                }
+              },
+              "queryRef": "dim_neighbourhood.hotel_like_share",
+              "nativeQueryRef": "hotel_like_share"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
